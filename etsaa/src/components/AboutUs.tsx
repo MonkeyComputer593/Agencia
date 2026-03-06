@@ -5,40 +5,13 @@ import { Map } from "lucide-react";
 export default function AboutUs() {
   return (
     <div className="bg-white scroll-mt-20" id="about">
-      {/* Hero Section */}
+      {/* Hero Section - Only Image */}
       <section className="relative h-[60vh] lg:h-[80vh] flex items-center justify-center overflow-hidden bg-black">
         <img
-          src="/assets/logo-etsaa.png "
-          alt="Amazon Jungle"
-          className="absolute inset-0 w-full h-full object-cover opacity-60"
+          src="/assets/logo-etsaa.png"
+          alt="ETSAATOURS"
+          className="absolute inset-0 w-full h-full object-contain"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/60" />
-        <div className="relative z-10 text-center text-white px-4">
-          <motion.span
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="text-[10px] font-bold uppercase tracking-[0.4em] mb-4 block"
-          >
-            Nuestra Esencia
-          </motion.span>
-          <motion.h1
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2 }}
-            className="text-4xl lg:text-9xl font-black mb-6 tracking-tighter leading-none uppercase"
-          >
-            TOURS CON <br /> <span className="text-white/80">PROPÓSITO</span>
-          </motion.h1>
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.4 }}
-            className="text-xs lg:text-sm text-gray-300 max-w-xl mx-auto font-medium uppercase tracking-widest leading-relaxed"
-          >
-            Somos guardianes de la selva y narradores de la cultura ancestral.
-            Descubre el corazón de la Amazonía con quienes mejor la conocen.
-          </motion.p>
-        </div>
       </section>
 
       {/* Vision & Mission */}

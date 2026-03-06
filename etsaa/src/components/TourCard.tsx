@@ -33,9 +33,9 @@ const TourCard: React.FC<TourCardProps> = ({ tour, onViewDetails }) => {
         <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300" />
       </div>
       
-      <div className="py-4 flex-1 flex flex-col">
-        <div className="flex items-start justify-between gap-2 mb-2">
-          <h3 className="text-base font-black uppercase tracking-tight text-gray-900 group-hover:text-[#F27D26] transition-colors leading-tight">
+      <div className="py-4 flex-1 flex flex-col min-h-0">
+        <div className="flex items-start justify-between gap-2 mb-2 min-w-0">
+          <h3 className="text-sm md:text-base font-black uppercase tracking-tight text-gray-900 group-hover:text-[#F27D26] transition-colors leading-tight truncate">
             {tour.title}
           </h3>
           <div className="flex items-center gap-1 text-[9px] font-bold text-gray-400 uppercase tracking-widest shrink-0">

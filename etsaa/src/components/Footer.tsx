@@ -1,10 +1,12 @@
 import React from 'react';
-import { Instagram, Facebook, Youtube, MessageCircle, Mail } from 'lucide-react';
+import { Instagram, Youtube, MessageCircle, Mail, MapPin } from 'lucide-react';
 
 const WHATSAPP = "+593961906731";
 const INSTAGRAM = "etsaatoursec";
 const TIKTOK = "etsaatoursec";
 const EMAIL = "etsaatoursec@gmail.com";
+const ADDRESS = "Macas, Ecuador";
+const MAPS_LINK = "https://maps.google.com/?q=Macas+Ecuador";
 
 export default function Footer() {
   const scrollToSection = (id: string) => {
@@ -33,15 +35,28 @@ export default function Footer() {
             <p className="text-gray-500 text-xs md:text-sm leading-relaxed max-w-xs">
               Especialistas en experiencias inmersivas que conectan a los viajeros con el corazón auténtico de Ecuador.
             </p>
-            <a 
-              href={`https://wa.me/${WHATSAPP.replace(/\D/g, '')}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#F27D26] text-white px-4 py-2 text-[10px] font-bold uppercase tracking-wider hover:bg-orange-600"
-            >
-              <MessageCircle className="w-4 h-4" />
-              WhatsApp
-            </a>
+            <div className="pt-2">
+              <a 
+                href={MAPS_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-gray-500 text-xs font-bold uppercase tracking-wider hover:text-[#F27D26]"
+              >
+                <MapPin className="w-4 h-4" />
+                {ADDRESS}
+              </a>
+            </div>
+            <div className="pt-1">
+              <a 
+                href={`https://wa.me/${WHATSAPP.replace(/\D/g, '')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#F27D26] text-white px-4 py-2 text-[10px] font-bold uppercase tracking-wider hover:bg-orange-600"
+              >
+                <MessageCircle className="w-4 h-4" />
+                WhatsApp
+              </a>
+            </div>
             <div className="flex gap-4 pt-2">
               <a 
                 href={`https://instagram.com/${INSTAGRAM}`} 
@@ -50,6 +65,14 @@ export default function Footer() {
                 className="text-gray-500 hover:text-[#F27D26]"
               >
                 <Instagram className="w-5 h-5" />
+              </a>
+              <a 
+                href={`https://youtube.com/@${INSTAGRAM}`} 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gray-500 hover:text-[#F27D26]"
+              >
+                <Youtube className="w-5 h-5" />
               </a>
               <a 
                 href={`https://tiktok.com/@${TIKTOK}`} 

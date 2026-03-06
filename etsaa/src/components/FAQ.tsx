@@ -11,10 +11,10 @@ const faqs = [
   {
     question: "¿Cuándo y cómo tengo que pagar?",
     answer:
-      "Recibirás un email felicitándote y adjuntando un enlace para el pago de la fianza a través de tarjeta de crédito, una vez completes el pago recibirás un enlace para añadirte al grupo de WhatsApp, oficialmente formarás parte de la expedición. El pago final se realizará ya una vez estés en el grupo de WhatsApp junto al líder de expedición quien ayudará en todo momento con la preparación previa al viaje. Recuerda que nos reservamos el derecho de modificar los métodos de pago, ya sea online o en efectivo, y los montos correspondientes, pudiendo convertirlos en uno único o dividirlos.",
+      "Recibirás un email adjuntando un enlace para el pago de la fianza a través de tarjeta de crédito, una vez completes el pago recibirás un enlace para añadirte al grupo de WhatsApp, oficialmente formarás parte de la expedición. El pago final se realizará ya una vez estés en el grupo de WhatsApp junto al líder de expedición quien ayudará en todo momento con la preparación previa al viaje. Recuerda que nos reservamos el derecho de modificar los métodos de pago, ya sea online o en efectivo, y los montos correspondientes, pudiendo convertirlos en uno único o dividirlos.",
   },
   {
-    question: "¿Cómo hago para llegar al punto de inicio de la expedición?",
+    question: "¿Cómo hago para llegar al punto de inicio del Tour?",
     answer:
       "En nuestras expediciones no incluimos los vuelos para que se pueda unir gente de todo el mundo. Una vez seleccionado para participar en la aventura, serás introducido en un grupo de WhatsApp privado de esa expedición. Nuestro Líder de Expedición te ayudará a encontrar las mejores combinaciones aéreas.",
   },
@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     question:
-      "Si he pagado el tour y finalmente no puedo ir al viaje… ¿hacéis devoluciones?",
+      "Si he pagado el tour y finalmente no puedo ir al viaje… ¿Realizan Devoluciones?",
     answer:
       "El depósito inicial y los pagos subsiguientes no serán reembolsables ni se aplicarán como descuentos en futuras expediciones, dado que cubren los costos asociados con la gestión de tu reserva y el esfuerzo de nuestro equipo, así como los pagos anticipados que frecuentemente tenemos que efectuar de acuerdo con los espacios reservados.",
   },
@@ -42,7 +42,7 @@ const faqs = [
       "Para poder acceder a nuestras expediciones debes ser mayor de edad (18 años), en caso contrario has de ir acompañado de tus padres o tutores legales.",
   },
   {
-    question: "Tengo una discapacidad ¿Puede acudir a la expedición?",
+    question: "Tengo una discapacidad ¿Puede acudir al Tour?",
     answer:
       "En este caso, debemos estudiar la situación dependiendo de la expedición. Algunas de nuestras aventuras exigen un serio desgaste físico.",
   },
